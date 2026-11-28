@@ -6,6 +6,8 @@ It ships two storefront implementations: an Alpine.js modal for Hyva themes and 
 
 Product page: [kishansavaliya.com/magento-2-quickview.html](https://kishansavaliya.com/magento-2-quickview.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - "Quick View" button on product cards on category, search result and advanced search result pages (Hyva: layout child block; Luma: injected next to the wishlist and compare icons).
@@ -192,7 +194,7 @@ The module has no uninstall script. The `panth_recently_viewed` and `panth_produ
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-quickview.html](https://kishansavaliya.com/magento-2-quickview.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-quickview/issues](https://github.com/mage2sk/module-quickview/issues)
 
