@@ -198,6 +198,10 @@ The module has no uninstall script. The `panth_recently_viewed` and `panth_produ
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-quickview/issues](https://github.com/mage2sk/module-quickview/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) covers installation, the configuration fields, what the storefront modal shows, the admin View Tracker dashboard and detail page, a short troubleshooting table and support contacts.
